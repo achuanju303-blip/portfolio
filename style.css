@@ -1,0 +1,36 @@
+* {
+   margin: 40;
+   padding: 0;
+}    
+body {
+    color:blueviolet;
+    background-color:aliceblue
+}
+h1 {
+    color:brown;
+    font-size: 35px;
+    text-align: center;
+}
+header {
+    background-color:aqua;
+    padding: 50px;
+    margin: 20px;
+}
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background:rgb(164, 161, 188);
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgb(red, green, blue)
+
+}
+
+nav a {
+    color:brown;
+    text-decoration: none;
+}
+img {
+    border-radius: 50%;
+
+}
